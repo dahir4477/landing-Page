@@ -30,6 +30,9 @@ yarn-error.log*
 .env.test.local
 .env.production.local
 
+# Kubernetes secrets (use secret.example.yaml as template)
+k8s/secret.yaml
+
 # vercel
 .vercel
 
